@@ -2,6 +2,7 @@
 # Simple requirements for Groq-based chatbot
  
 streamlit==1.28.0
+protobuf==3.20.3
 groq==0.9.0
 python-dotenv==1.0.0
 httpx==0.27.2
